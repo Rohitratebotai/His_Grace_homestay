@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+@import url('<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">');
+
+@import 'swiper/css';
+@import 'swiper/css/navigation';
+@import 'swiper/css/pagination';
+@import 'swiper/css/scrollbar';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+  /* Hides the scrollbar */
+}
+
+/* :root {
+  --primary-background-color: #fff;
+  --secondary-background-color: #f8f8f8;
+  --primary-color: #bda26c;
+} */
+
+:root {
+  --primary-background-color: #faf8f4;
+  --secondary-background-color: #f0fdfd;
+  --primary-color: #02b3b8;
+  --primary-color-dark: #019499;
+  --primary-color-light: #e6fafa;
+  --primary-color-border: #b8e9ea;
+  --text-primary: #1a2e2e;
+  --text-secondary: #4a6060;
+  --text-muted: #8aabab;
+}
