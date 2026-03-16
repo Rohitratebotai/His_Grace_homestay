@@ -2,7 +2,7 @@ import { useNavigate } from "react-router-dom";
 import { propertyData } from "../../../data";
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Navigation, Pagination, Scrollbar, A11y, Autoplay } from 'swiper/modules';
-import { FaStar, FaStarHalfAlt, FaRegStar } from "react-icons/fa";
+// import { FaStar, FaStarHalfAlt, FaRegStar } from "react-icons/fa";
 import { useParams } from "react-router-dom";
 import { useEffect, useState } from "react";
 
@@ -260,7 +260,7 @@ const Homepage_Properties = () => {
 
             <section style={{
                 background: 'linear-gradient(180deg, #faf8f4 0%, #f0fdfd 100%)',
-                padding: '200px 40px 60px',
+                padding: '130px 40px 60px',
             }}>
                 <div style={{ maxWidth: 1200, margin: '0 auto' }}>
 
@@ -386,7 +386,7 @@ const Homepage_Properties = () => {
 
                                         {/* footer: rating + book btn */}
                                         <div className="hp-card-footer">
-                                            <div className="hp-rating">
+                                            {/* <div className="hp-rating">
                                                 <span className="hp-rating-num">{property.property_rating}</span>
                                                 <div className="hp-stars">
                                                     {Array.from({ length: 5 }).map((_, i) => {
@@ -402,7 +402,7 @@ const Homepage_Properties = () => {
                                                     })}
                                                 </div>
                                                 <span className="hp-reviews">({property.property_reviews})</span>
-                                            </div>
+                                            </div> */}
 
                                             <a
                                                 href={property.property_bookNow}

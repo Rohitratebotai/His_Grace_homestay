@@ -212,11 +212,7 @@ const Homepage_Categories = () => {
                     </div>
 
                     {/* ── GRID ── */}
-                    <div style={{
-                        display: 'grid',
-                        gridTemplateColumns: 'repeat(2, 1fr)',
-                        gap: 20,
-                    }}>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                         {propertyData.map(({ category_type, category_img }, index) => {
                             const slug = category_type.toLowerCase().replace(/\s+/g, "-");
 

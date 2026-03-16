@@ -112,12 +112,7 @@ const Amenities = () => {
                 }
             `}</style>
 
-            <section style={{
-                background: 'linear-gradient(180deg, #faf8f4 0%, #f0fdfd 60%, #faf8f4 100%)',
-                padding: '88px 80px 80px',
-                position: 'relative',
-                overflow: 'hidden',
-            }}>
+            <section className="bg-[linear-gradient(180deg,#faf8f4_0%,#f0fdfd_60%,#faf8f4_100%)] pt-[88px] pb-[80px] px-[40px] md:px-[80px] relative overflow-hidden">
 
                 {/* background circle accents */}
                 <div style={{

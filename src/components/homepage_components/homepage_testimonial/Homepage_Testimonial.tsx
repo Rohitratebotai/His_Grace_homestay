@@ -18,10 +18,6 @@ const Homepage_Testimonial = () => {
             clientName: 'Nupur Singh',
         },
         {
-            review: "Food was delicious and location convenient. Mr. Narendar at reception took great care of us during our stay.",
-            clientName: 'SKul Shrestha',
-        },
-        {
             review: "The rooms and washrooms were hygienic, and the staff were very friendly. Highly recommend this place!",
             clientName: 'Rajesh Jha',
         },

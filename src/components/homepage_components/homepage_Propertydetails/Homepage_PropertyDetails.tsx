@@ -280,7 +280,7 @@ const PropertyDetails = () => {
 
                 /* ━━━━━━━━━━━━ TABS ━━━━━━━━━━━━ */
                 .bh-tabs-outer {
-                    position: sticky; top: 0; z-index: 200;
+                    position: sticky; top: 70px; z-index: 200;
                     background: rgba(250,248,244,0.96);
                     backdrop-filter: blur(12px);
                     -webkit-backdrop-filter: blur(12px);

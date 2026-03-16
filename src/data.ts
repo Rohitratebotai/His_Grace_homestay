@@ -110,17 +110,21 @@ import ph13 from './assets/HIS GRACE PREMIUM HOMESTAY/img_22.jpg'
 // All Properties Data
 export const propertyData = [
     {
-        id: 0,
+        id: 1,
         category_type: "Beach",
         category_img: beach,
         properties: [
             {
                 id: 1,
                 property_name: "His Grace Beach Avenue",
-                property_description: "Experience a peaceful and comfortable stay at our cozy hotel in Delhi, located near Mahipalpur. Our hotel features 2 spacious bedrooms, 1 hall, 1 well-equipped kitchen, 1 toilet, and a dedicated prayer room, ensuring a homely and relaxing environment for our guests. Surrounded by a vibrant cityscape, we have a beautiful garden where you can unwind and enjoy nature. Additionally, we offer a spacious parking area for your convenience. Whether you're here for business or leisure, our hotel is the perfect getaway for families and travelers alike.",
-                property_location: " 844, Part-2, 845/2, Bypass Road, Defence Enclave, Mahipalpur, Delhi, New Delhi, Delhi 110037",
+                property_description: "Enjoy a relaxing beachside stay at His Grace Beach Avenue, a beautiful villa located near Thottam Beach in Malpe, Udupi. This comfortable villa offers spacious bedrooms, modern washrooms, a cozy living area, and a peaceful environment perfect for families and groups. Surrounded by the scenic coastal charm of Malpe, guests can enjoy fresh sea breeze, nearby beaches, and a calm atmosphere ideal for a refreshing getaway. The property also provides convenient amenities such as parking, internet access, and comfortable air-conditioned rooms to ensure a pleasant and memorable stay.",
+
+                property_location: "Dsouza Compound, Near Marigudi Temple, Thottam Beach Road, Malpe, Udupi, Karnataka 576108",
+
                 property_img: [BeachA1, BeachA2, BeachA3, BeachA4, BeachA5, BeachA6, BeachA7, BeachA8, BeachA9, BeachA10, BeachA11, BeachA12, BeachA13, BeachA14],
-                property_gmap: "https://www.google.com/maps/place/Aerovilla+by+JMD+Group/@28.5417358,77.1296425,17z/data=!4m11!3m10!1s0x390d1debd582e819:0x9a5db2c9ffb990cc!5m4!1s2026-01-31!2i4!4m1!1i2!8m2!3d28.5417311!4d77.1322174!16s%2Fg%2F11wv6xjxb8?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+
+                property_gmap: "https://www.google.com/maps/search/?api=1&query=His+Grace+Beach+Avenue+Malpe+Udupi",
+
                 property_amenities: [
                     {
                         amenities_type: "Bedrooms",
@@ -129,28 +133,31 @@ export const propertyData = [
                     },
                     {
                         amenities_type: "Washrooms",
-                        amenities_availablity: 'available',
+                        amenities_availablity: "available",
                         amenities_count: 2,
                         amenities_icon: "shower",
                     },
                     {
                         amenities_type: "Parking",
-                        amenities_availablity: 'available',
+                        amenities_availablity: "available",
                         amenities_icon: "car",
                     },
                     {
                         amenities_type: "Internet",
-                        amenities_availablity: 'available',
+                        amenities_availablity: "available",
                         amenities_icon: "wifi",
                     },
                     {
                         amenities_type: "Air condition",
-                        amenities_availablity: 'available',
+                        amenities_availablity: "available",
                         amenities_icon: "ac",
                     }
                 ],
+
                 property_services: ["Mineral Water", "Free Parking", "TV", "Hot & Cold Water"],
+
                 status: "Available",
+
                 property_details: [
                     {
                         type: "Newspaper",
@@ -167,44 +174,47 @@ export const propertyData = [
                     {
                         type: "Ceiling Fan",
                         value: "available"
-                    },
+                    }
                 ],
+
                 property_aditional_details: [
                     {
                         type: "CCTV",
                         value: "available"
                     },
                     {
-                        type: "Fire Extinguishers ",
+                        type: "Fire Extinguishers",
                         value: "available"
                     }
                 ],
+
                 property_address: [
                     {
                         type: "Place",
-                        value: "844, Part-2, 845/2, Bypass Road, Mahipalpur"
+                        value: "Dsouza Compound, Near Marigudi Temple"
                     },
                     {
                         type: "City",
-                        value: "New Delhi"
+                        value: "Udupi"
                     },
                     {
                         type: "Area",
-                        value: "Defence Enclave"
+                        value: "Malpe, Thottam Beach Road"
                     },
                     {
                         type: "State",
-                        value: "Delhi"
+                        value: "Karnataka"
                     },
                     {
                         type: "Postal Code",
-                        value: "110037"
+                        value: "576108"
                     },
                     {
                         type: "Country",
                         value: "India"
                     }
                 ],
+
                 property_contact: [
                     {
                         type: "Phone",
@@ -213,19 +223,24 @@ export const propertyData = [
                     {
                         type: "Email",
                         value: "marvelousmangalore@gmail.com"
-                    },
+                    }
                 ],
+
                 mapSrc: [
-                    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d692.5439918422682!2d77.1323407!3d28.5416933!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d1debd582e819%3A0x9a5db2c9ffb990cc!2sAerovilla!5e1!3m2!1sen!2sin!4v1743852730043!5m2!1sen!2sin"
+                    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3881.7131123007575!2d74.69636227455261!3d13.36810650606238!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbcbd38383c47bb%3A0xb68250ae82b87264!2sHis%20Grace%20Beach%20Avenue!5e0!3m2!1sen!2sin!4v1773483308903!5m2!1sen!2sin"
                 ]
             },
             {
                 id: 2,
-                property_name: "His Grace Beach Houses",
-                property_description: "Experience a peaceful and comfortable stay at our cozy hotel in Delhi, located near Mahipalpur. Our hotel features 2 spacious bedrooms, 1 hall, 1 well-equipped kitchen, 1 toilet, and a dedicated prayer room, ensuring a homely and relaxing environment for our guests. Surrounded by a vibrant cityscape, we have a beautiful garden where you can unwind and enjoy nature. Additionally, we offer a spacious parking area for your convenience. Whether you're here for business or leisure, our hotel is the perfect getaway for families and travelers alike.",
-                property_location: " 844, Part-2, 845/2, Bypass Road, Defence Enclave, Mahipalpur, Delhi, New Delhi, Delhi 110037",
+                property_name: "His Grace Beach Cottages",
+                property_description: "Relax and unwind at His Grace Beach Cottages, a charming villa-style stay located near the serene shores of Thottam Beach in Malpe, Udupi. Surrounded by the beauty of coastal Karnataka, this peaceful property offers comfortable bedrooms, clean washrooms, and a cozy living space ideal for families, couples, and small groups. Guests can enjoy the refreshing sea breeze, nearby beach walks, and the calm natural surroundings that make this destination perfect for a relaxing getaway. With convenient amenities such as parking, WiFi, air-conditioned rooms, and essential services, His Grace Beach Cottages ensures a comfortable and memorable stay near Malpe Beach.",
+
+                property_location: "Thottam, Malpe, Badanidiyoor, Udupi, Karnataka 576108",
+
                 property_img: [BeachH1, BeachH2, BeachH3, BeachH4, BeachH5, BeachH6, BeachH7, BeachH8, BeachH9, BeachH10, BeachH11, BeachH12, BeachH13, BeachH14, BeachH15, BeachH16, BeachH17],
-                property_gmap: "https://www.google.com/maps/place/Aerovilla+by+JMD+Group/@28.5417358,77.1296425,17z/data=!4m11!3m10!1s0x390d1debd582e819:0x9a5db2c9ffb990cc!5m4!1s2026-01-31!2i4!4m1!1i2!8m2!3d28.5417311!4d77.1322174!16s%2Fg%2F11wv6xjxb8?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+
+                property_gmap: "https://www.google.com/maps/search/?api=1&query=His+Grace+Beach+Cottages+Malpe+Udupi",
+
                 property_amenities: [
                     {
                         amenities_type: "Bedrooms",
@@ -234,28 +249,31 @@ export const propertyData = [
                     },
                     {
                         amenities_type: "Washrooms",
-                        amenities_availablity: 'available',
+                        amenities_availablity: "available",
                         amenities_count: 2,
                         amenities_icon: "shower",
                     },
                     {
                         amenities_type: "Parking",
-                        amenities_availablity: 'available',
+                        amenities_availablity: "available",
                         amenities_icon: "car",
                     },
                     {
                         amenities_type: "Internet",
-                        amenities_availablity: 'available',
+                        amenities_availablity: "available",
                         amenities_icon: "wifi",
                     },
                     {
                         amenities_type: "Air condition",
-                        amenities_availablity: 'available',
+                        amenities_availablity: "available",
                         amenities_icon: "ac",
                     }
                 ],
+
                 property_services: ["Mineral Water", "Free Parking", "TV", "Hot & Cold Water"],
+
                 status: "Available",
+
                 property_details: [
                     {
                         type: "Newspaper",
@@ -272,44 +290,47 @@ export const propertyData = [
                     {
                         type: "Ceiling Fan",
                         value: "available"
-                    },
+                    }
                 ],
+
                 property_aditional_details: [
                     {
                         type: "CCTV",
                         value: "available"
                     },
                     {
-                        type: "Fire Extinguishers ",
+                        type: "Fire Extinguishers",
                         value: "available"
                     }
                 ],
+
                 property_address: [
                     {
                         type: "Place",
-                        value: "844, Part-2, 845/2, Bypass Road, Mahipalpur"
+                        value: "Thottam"
                     },
                     {
                         type: "City",
-                        value: "New Delhi"
+                        value: "Udupi"
                     },
                     {
                         type: "Area",
-                        value: "Defence Enclave"
+                        value: "Malpe, Badanidiyoor"
                     },
                     {
                         type: "State",
-                        value: "Delhi"
+                        value: "Karnataka"
                     },
                     {
                         type: "Postal Code",
-                        value: "110037"
+                        value: "576108"
                     },
                     {
                         type: "Country",
                         value: "India"
                     }
                 ],
+
                 property_contact: [
                     {
                         type: "Phone",
@@ -318,19 +339,24 @@ export const propertyData = [
                     {
                         type: "Email",
                         value: "marvelousmangalore@gmail.com"
-                    },
+                    }
                 ],
+
                 mapSrc: [
-                    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d692.5439918422682!2d77.1323407!3d28.5416933!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d1debd582e819%3A0x9a5db2c9ffb990cc!2sAerovilla!5e1!3m2!1sen!2sin!4v1743852730043!5m2!1sen!2sin"
+                    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3881.667001414443!2d74.69501307455272!3d13.370970205997727!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbcbd799d3acb0f%3A0x49f276e9f15262a1!2sHis%20Grace%20Beach%20Cottages!5e0!3m2!1sen!2sin!4v1773483235613!5m2!1sen!2sin"
                 ]
             },
             {
                 id: 3,
                 property_name: "His Grace Beach Mansion",
-                property_description: "Experience a peaceful and comfortable stay at our cozy hotel in Delhi, located near Mahipalpur. Our hotel features 2 spacious bedrooms, 1 hall, 1 well-equipped kitchen, 1 toilet, and a dedicated prayer room, ensuring a homely and relaxing environment for our guests. Surrounded by a vibrant cityscape, we have a beautiful garden where you can unwind and enjoy nature. Additionally, we offer a spacious parking area for your convenience. Whether you're here for business or leisure, our hotel is the perfect getaway for families and travelers alike.",
-                property_location: " 844, Part-2, 845/2, Bypass Road, Defence Enclave, Mahipalpur, Delhi, New Delhi, Delhi 110037",
+                property_description: "Experience a relaxing coastal stay at His Grace Beach Mansion, a spacious villa located near the beautiful Thottam Beach in Malpe, Udupi. This comfortable property offers well-designed bedrooms, clean washrooms, and a cozy living area perfect for families and groups. Surrounded by the natural beauty of the coastline and close to popular attractions in Malpe and Udupi, the villa provides a peaceful environment where guests can unwind and enjoy the sea breeze. With modern amenities, convenient parking, and a homely atmosphere, His Grace Beach Mansion is an ideal destination for a memorable beachside getaway.",
+
+                property_location: "Thottam Beach Road, Malpe, Udupi, Karnataka 576108",
+
                 property_img: [BeachM1, BeachM2, BeachM3, BeachM4, BeachM5, BeachM6, BeachM7, BeachM8, BeachM9, BeachM10, BeachM11, BeachM12, BeachM13],
-                property_gmap: "https://www.google.com/maps/place/Aerovilla+by+JMD+Group/@28.5417358,77.1296425,17z/data=!4m11!3m10!1s0x390d1debd582e819:0x9a5db2c9ffb990cc!5m4!1s2026-01-31!2i4!4m1!1i2!8m2!3d28.5417311!4d77.1322174!16s%2Fg%2F11wv6xjxb8?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+
+                property_gmap: "https://www.google.com/maps/search/?api=1&query=Marigudi+Temple+Thottam+Beach+Road+Malpe+Udupi",
+
                 property_amenities: [
                     {
                         amenities_type: "Bedrooms",
@@ -339,28 +365,31 @@ export const propertyData = [
                     },
                     {
                         amenities_type: "Washrooms",
-                        amenities_availablity: 'available',
+                        amenities_availablity: "available",
                         amenities_count: 2,
                         amenities_icon: "shower",
                     },
                     {
                         amenities_type: "Parking",
-                        amenities_availablity: 'available',
+                        amenities_availablity: "available",
                         amenities_icon: "car",
                     },
                     {
                         amenities_type: "Internet",
-                        amenities_availablity: 'available',
+                        amenities_availablity: "available",
                         amenities_icon: "wifi",
                     },
                     {
                         amenities_type: "Air condition",
-                        amenities_availablity: 'available',
+                        amenities_availablity: "available",
                         amenities_icon: "ac",
                     }
                 ],
+
                 property_services: ["Mineral Water", "Free Parking", "TV", "Hot & Cold Water"],
+
                 status: "Available",
+
                 property_details: [
                     {
                         type: "Newspaper",
@@ -377,49 +406,48 @@ export const propertyData = [
                     {
                         type: "Ceiling Fan",
                         value: "available"
-                    },
+                    }
                 ],
+
                 property_aditional_details: [
                     {
                         type: "CCTV",
                         value: "available"
                     },
                     {
-                        type: "Fire Extinguishers ",
+                        type: "Fire Extinguishers",
                         value: "available"
                     }
                 ],
+
                 property_address: [
                     {
                         type: "Place",
-                        value: "844, Part-2, 845/2, Bypass Road, Mahipalpur"
+                        value: "Near D'souza Compound"
                     },
                     {
                         type: "City",
-                        value: "New Delhi"
+                        value: "Udupi"
                     },
                     {
                         type: "Area",
-                        value: "Defence Enclave"
+                        value: "Thottam Beach Road, Malpe"
                     },
                     {
                         type: "State",
-                        value: "Delhi"
+                        value: "Karnataka"
                     },
                     {
                         type: "Postal Code",
-                        value: "110037"
+                        value: "576108"
                     },
                     {
                         type: "Country",
                         value: "India"
                     }
                 ],
+
                 property_contact: [
-                    {
-                        type: "Phone",
-                        value: "+91 9266772002"
-                    },
                     {
                         type: "Phone",
                         value: "+91 8310510761"
@@ -427,26 +455,31 @@ export const propertyData = [
                     {
                         type: "Email",
                         value: "marvelousmangalore@gmail.com"
-                    },
+                    }
                 ],
+
                 mapSrc: [
-                    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d692.5439918422682!2d77.1323407!3d28.5416933!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d1debd582e819%3A0x9a5db2c9ffb990cc!2sAerovilla!5e1!3m2!1sen!2sin!4v1743852730043!5m2!1sen!2sin"
+                    "https://www.google.com/maps?q=Marigudi+Temple+Thottam+Beach+Road+Malpe+Udupi+Karnataka+576108&output=embed"
                 ]
             },
         ]
     },
     {
-        id: 1,
+        id: 2,
         category_type: "HomeStay",
         category_img: homestay,
         properties: [
             {
                 id: 4,
                 property_name: "His Grace Holiday Home - 1",
-                property_description: "Experience a peaceful and comfortable stay at our cozy hotel in Delhi, located near Mahipalpur. Our hotel features 2 spacious bedrooms, 1 hall, 1 well-equipped kitchen, 1 toilet, and a dedicated prayer room, ensuring a homely and relaxing environment for our guests. Surrounded by a vibrant cityscape, we have a beautiful garden where you can unwind and enjoy nature. Additionally, we offer a spacious parking area for your convenience. Whether you're here for business or leisure, our hotel is the perfect getaway for families and travelers alike.",
-                property_location: " 844, Part-2, 845/2, Bypass Road, Defence Enclave, Mahipalpur, Delhi, New Delhi, Delhi 110037",
+                property_description: "Enjoy a comfortable and relaxing stay at His Grace Holiday Home, a spacious villa located in the peaceful area of Kodavoor near Udupi. This welcoming holiday home offers well-maintained bedrooms, clean washrooms, a cozy living space, and a fully functional area for families and groups to relax. Surrounded by a calm residential environment and close to popular coastal attractions, the property provides the perfect blend of comfort and convenience. Guests can enjoy modern amenities, ample parking space, and a homely atmosphere, making it an ideal choice for a memorable getaway in coastal Karnataka.",
+
+                property_location: "D'souza Compound, Garadimajalu Post, Kodavoor, Udupi, Karnataka 576106",
+
                 property_img: [hs1img1, hs1img2, hs1img3, hs1img4, hs1img5, hs1img6, hs1img7, hs1img8, hs1img9, hs1img10, hs1img11, hs1img12, hs1img13, hs1img14, hs1img15, hs1img16, hs1img17, hs1img18],
-                property_gmap: "https://www.google.com/maps/place/Aerovilla+by+JMD+Group/@28.5417358,77.1296425,17z/data=!4m11!3m10!1s0x390d1debd582e819:0x9a5db2c9ffb990cc!5m4!1s2026-01-31!2i4!4m1!１i2!8m2!3d28.54１73１１!4d77.１3２２１７４!１6s%2Fg%2１１wv６xjxb８?entry=ttu&g_ep=EgoyMDI１MTIwOS4wIKXMDSoKLDEwMDc5MjA２OUgBUAM%3D",
+
+                property_gmap: "https://www.google.com/maps/search/?api=1&query=Dsouza+Compound+Garadimajalu+Post+Kodavoor+Udupi",
+
                 property_amenities: [
                     {
                         amenities_type: "Bedrooms",
@@ -455,28 +488,31 @@ export const propertyData = [
                     },
                     {
                         amenities_type: "Washrooms",
-                        amenities_availablity: 'available',
+                        amenities_availablity: "available",
                         amenities_count: 2,
                         amenities_icon: "shower",
                     },
                     {
                         amenities_type: "Parking",
-                        amenities_availablity: 'available',
+                        amenities_availablity: "available",
                         amenities_icon: "car",
                     },
                     {
                         amenities_type: "Internet",
-                        amenities_availablity: 'available',
+                        amenities_availablity: "available",
                         amenities_icon: "wifi",
                     },
                     {
                         amenities_type: "Air condition",
-                        amenities_availablity: 'available',
+                        amenities_availablity: "available",
                         amenities_icon: "ac",
                     }
                 ],
+
                 property_services: ["Mineral Water", "Free Parking", "TV", "Hot & Cold Water"],
+
                 status: "Available",
+
                 property_details: [
                     {
                         type: "Newspaper",
@@ -493,49 +529,48 @@ export const propertyData = [
                     {
                         type: "Ceiling Fan",
                         value: "available"
-                    },
+                    }
                 ],
+
                 property_aditional_details: [
                     {
                         type: "CCTV",
                         value: "available"
                     },
                     {
-                        type: "Fire Extinguishers ",
+                        type: "Fire Extinguishers",
                         value: "available"
                     }
                 ],
+
                 property_address: [
                     {
                         type: "Place",
-                        value: "844, Part-2, 845/2, Bypass Road, Mahipalpur"
+                        value: "D'souza Compound"
                     },
                     {
                         type: "City",
-                        value: "New Delhi"
+                        value: "Udupi"
                     },
                     {
                         type: "Area",
-                        value: "Defence Enclave"
+                        value: "Garadimajalu Post, Kodavoor"
                     },
                     {
                         type: "State",
-                        value: "Delhi"
+                        value: "Karnataka"
                     },
                     {
                         type: "Postal Code",
-                        value: "110037"
+                        value: "576106"
                     },
                     {
                         type: "Country",
                         value: "India"
                     }
                 ],
+
                 property_contact: [
-                    {
-                        type: "Phone",
-                        value: "+91 9266772002"
-                    },
                     {
                         type: "Phone",
                         value: "+91 8310510761"
@@ -543,19 +578,24 @@ export const propertyData = [
                     {
                         type: "Email",
                         value: "marvelousmangalore@gmail.com"
-                    },
+                    }
                 ],
+
                 mapSrc: [
-                    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d692.5439918422682!2d77.1323407!3d28.5416933!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d1debd582e819%3A0x9a5db2c9ffb990cc!2sAerovilla!5e1!3m2!1sen!2sin!4v1743852730043!5m2!1sen!2sin"
+                    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3881.719513730002!2d74.7134389!3d13.3677089!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbcbd968753619d%3A0xf2fc4d723337a7be!2sHis%20Grace%20Holiday%20home!5e0!3m2!1sen!2sin!4v1773488337291!5m2!1sen!2sin"
                 ]
             },
             {
                 id: 5,
                 property_name: "His Grace Holiday Home - 2",
-                property_description: "Experience a peaceful and comfortable stay at our cozy hotel in Delhi, located near Mahipalpur. Our hotel features 2 spacious bedrooms, 1 hall, 1 well-equipped kitchen, 1 toilet, and a dedicated prayer room, ensuring a homely and relaxing environment for our guests. Surrounded by a vibrant cityscape, we have a beautiful garden where you can unwind and enjoy nature. Additionally, we offer a spacious parking area for your convenience. Whether you're here for business or leisure, our hotel is the perfect getaway for families and travelers alike.",
-                property_location: " 844, Part-2, 845/2, Bypass Road, Defence Enclave, Mahipalpur, Delhi, New Delhi, Delhi 110037",
+                property_description: "Experience a relaxing and homely stay at His Grace Holiday Home - 2, a comfortable villa located in the peaceful neighborhood of Kodavoor near Udupi. This spacious holiday home offers well-maintained bedrooms, clean washrooms, and a cozy living area, making it ideal for families and groups looking for a calm and convenient stay. The property is surrounded by a quiet residential atmosphere while still being close to major attractions, beaches, and the cultural charm of Udupi. With modern amenities, ample parking, and a welcoming environment, this holiday home ensures a pleasant and memorable stay for all guests.",
+
+                property_location: "D'souza Compound, Garadimajalu Post, Kodavoor, Udupi, Karnataka 576106",
+
                 property_img: [hs2img1, hs2img2, hs2img3, hs2img4, hs2img5, hs2img6, hs2img7, hs2img8, hs2img9, hs2img10, hs2img11, hs2img12, hs2img13, hs2img14, hs2img15, hs2img16, hs2img17],
-                property_gmap: "https://www.google.com/maps/place/Aerovilla+by+JMD+Group/@28.5417358,77.1296425,17z/data=!4m11!3m10!1s0x390d1debd582e819:0x9a5db2c9ffb990cc!5m4!1s2026-01-31!2i4!4m1!1i2!8m2!3d28.5417311!4d77.1322174!16s%2Fg%2F11wv6xjxb8?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+
+                property_gmap: "https://www.google.com/maps/search/?api=1&query=Dsouza+Compound+Garadimajalu+Post+Kodavoor+Udupi",
+
                 property_amenities: [
                     {
                         amenities_type: "Bedrooms",
@@ -564,28 +604,31 @@ export const propertyData = [
                     },
                     {
                         amenities_type: "Washrooms",
-                        amenities_availablity: 'available',
+                        amenities_availablity: "available",
                         amenities_count: 2,
                         amenities_icon: "shower",
                     },
                     {
                         amenities_type: "Parking",
-                        amenities_availablity: 'available',
+                        amenities_availablity: "available",
                         amenities_icon: "car",
                     },
                     {
                         amenities_type: "Internet",
-                        amenities_availablity: 'available',
+                        amenities_availablity: "available",
                         amenities_icon: "wifi",
                     },
                     {
                         amenities_type: "Air condition",
-                        amenities_availablity: 'available',
+                        amenities_availablity: "available",
                         amenities_icon: "ac",
                     }
                 ],
+
                 property_services: ["Mineral Water", "Free Parking", "TV", "Hot & Cold Water"],
+
                 status: "Available",
+
                 property_details: [
                     {
                         type: "Newspaper",
@@ -602,49 +645,48 @@ export const propertyData = [
                     {
                         type: "Ceiling Fan",
                         value: "available"
-                    },
+                    }
                 ],
+
                 property_aditional_details: [
                     {
                         type: "CCTV",
                         value: "available"
                     },
                     {
-                        type: "Fire Extinguishers ",
+                        type: "Fire Extinguishers",
                         value: "available"
                     }
                 ],
+
                 property_address: [
                     {
                         type: "Place",
-                        value: "844, Part-2, 845/2, Bypass Road, Mahipalpur"
+                        value: "D'souza Compound"
                     },
                     {
                         type: "City",
-                        value: "New Delhi"
+                        value: "Udupi"
                     },
                     {
                         type: "Area",
-                        value: "Defence Enclave"
+                        value: "Garadimajalu Post, Kodavoor"
                     },
                     {
                         type: "State",
-                        value: "Delhi"
+                        value: "Karnataka"
                     },
                     {
                         type: "Postal Code",
-                        value: "110037"
+                        value: "576106"
                     },
                     {
                         type: "Country",
                         value: "India"
                     }
                 ],
+
                 property_contact: [
-                    {
-                        type: "Phone",
-                        value: "+91 9266772002"
-                    },
                     {
                         type: "Phone",
                         value: "+91 8310510761"
@@ -652,19 +694,24 @@ export const propertyData = [
                     {
                         type: "Email",
                         value: "marvelousmangalore@gmail.com"
-                    },
+                    }
                 ],
+
                 mapSrc: [
-                    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d692.5439918422682!2d77.1323407!3d28.5416933!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d1debd582e819%3A0x9a5db2c9ffb990cc!2sAerovilla!5e1!3m2!1sen!2sin!4v1743852730043!5m2!1sen!2sin"
+                    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3881.719513730002!2d74.7134389!3d13.3677089!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbcbd968753619d%3A0xf2fc4d723337a7be!2sHis%20Grace%20Holiday%20home!5e0!3m2!1sen!2sin!4v1773488337291!5m2!1sen!2sin"
                 ]
             },
             {
                 id: 6,
                 property_name: "His Grace Premium Homestay",
-                property_description: "Experience a peaceful and comfortable stay at our cozy hotel in Delhi, located near Mahipalpur. Our hotel features 2 spacious bedrooms, 1 hall, 1 well-equipped kitchen, 1 toilet, and a dedicated prayer room, ensuring a homely and relaxing environment for our guests. Surrounded by a vibrant cityscape, we have a beautiful garden where you can unwind and enjoy nature. Additionally, we offer a spacious parking area for your convenience. Whether you're here for business or leisure, our hotel is the perfect getaway for families and travelers alike.",
-                property_location: " 844, Part-2, 845/2, Bypass Road, Defence Enclave, Mahipalpur, Delhi, New Delhi, Delhi 110037",
+                property_description: "Enjoy a luxurious and comfortable stay at His Grace Premium Homestay, a beautifully designed villa located in the peaceful locality of Kodavoor near Udupi. This premium homestay offers spacious bedrooms, modern washrooms, and a cozy living space that is perfect for families, couples, and groups. Surrounded by a calm and pleasant environment, guests can experience the charm of coastal Karnataka while enjoying modern amenities and a homely atmosphere. With convenient facilities, ample parking, and easy access to nearby beaches and attractions, His Grace Premium Homestay provides an ideal setting for a relaxing and memorable stay.",
+
+                property_location: "D'souza Compound, Garadimajalu Post, Kodavoor, Udupi, Karnataka 576106",
+
                 property_img: [ph1, ph2, ph3, ph4, ph5, ph6, ph7, ph8, ph9, ph10, ph11, ph12, ph13],
-                property_gmap: "https://www.google.com/maps/place/Aerovilla+by+JMD+Group/@28.5417358,77.1296425,17z/data=!4m11!3m10!1s0x390d1debd582e819:0x9a5db2c9ffb990cc!5m4!1s2026-01-31!2i4!4m1!1i2!8m2!3d28.5417311!4d77.1322174!16s%2Fg%2F11wv6xjxb8?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D",
+
+                property_gmap: "https://www.google.com/maps/search/?api=1&query=Dsouza+Compound+Garadimajalu+Post+Kodavoor+Udupi",
+
                 property_amenities: [
                     {
                         amenities_type: "Bedrooms",
@@ -673,28 +720,31 @@ export const propertyData = [
                     },
                     {
                         amenities_type: "Washrooms",
-                        amenities_availablity: 'available',
+                        amenities_availablity: "available",
                         amenities_count: 2,
                         amenities_icon: "shower",
                     },
                     {
                         amenities_type: "Parking",
-                        amenities_availablity: 'available',
+                        amenities_availablity: "available",
                         amenities_icon: "car",
                     },
                     {
                         amenities_type: "Internet",
-                        amenities_availablity: 'available',
+                        amenities_availablity: "available",
                         amenities_icon: "wifi",
                     },
                     {
                         amenities_type: "Air condition",
-                        amenities_availablity: 'available',
+                        amenities_availablity: "available",
                         amenities_icon: "ac",
                     }
                 ],
+
                 property_services: ["Mineral Water", "Free Parking", "TV", "Hot & Cold Water"],
+
                 status: "Available",
+
                 property_details: [
                     {
                         type: "Newspaper",
@@ -711,49 +761,48 @@ export const propertyData = [
                     {
                         type: "Ceiling Fan",
                         value: "available"
-                    },
+                    }
                 ],
+
                 property_aditional_details: [
                     {
                         type: "CCTV",
                         value: "available"
                     },
                     {
-                        type: "Fire Extinguishers ",
+                        type: "Fire Extinguishers",
                         value: "available"
                     }
                 ],
+
                 property_address: [
                     {
                         type: "Place",
-                        value: "844, Part-2, 845/2, Bypass Road, Mahipalpur"
+                        value: "D'souza Compound"
                     },
                     {
                         type: "City",
-                        value: "New Delhi"
+                        value: "Udupi"
                     },
                     {
                         type: "Area",
-                        value: "Defence Enclave"
+                        value: "Garadimajalu Post, Kodavoor"
                     },
                     {
                         type: "State",
-                        value: "Delhi"
+                        value: "Karnataka"
                     },
                     {
                         type: "Postal Code",
-                        value: "110037"
+                        value: "576106"
                     },
                     {
                         type: "Country",
                         value: "India"
                     }
                 ],
+
                 property_contact: [
-                    {
-                        type: "Phone",
-                        value: "+91 9266772002"
-                    },
                     {
                         type: "Phone",
                         value: "+91 8310510761"
@@ -761,12 +810,13 @@ export const propertyData = [
                     {
                         type: "Email",
                         value: "marvelousmangalore@gmail.com"
-                    },
+                    }
                 ],
+
                 mapSrc: [
-                    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d692.5439918422682!2d77.1323407!3d28.5416933!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d1debd582e819%3A0x9a5db2c9ffb990cc!2sAerovilla!5e1!3m2!1sen!2sin!4v1743852730043!5m2!1sen!2sin"
+                    "https://www.google.com/maps?q=Dsouza+Compound+Garadimajalu+Post+Kodavoor+Karnataka+576106&output=embed"
                 ]
-            },
+            }
         ]
     }
 ];
