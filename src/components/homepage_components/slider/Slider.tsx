@@ -77,7 +77,7 @@ const Slider = () => {
             </div>
 
             {/* Overlay Form */}
-            <div className='z-20 absolute mt-10 inset-0 w-full h-[72.2vh] md:h-[93.5%] flex items-center justify-center'
+            <div className='z-20 absolute mt-10 inset-0 w-full h-[72.2vh] md:h-[94%] flex items-center justify-center'
                 style={{ background: 'linear-gradient(to bottom, rgba(0,0,0,0.85) 0%, rgba(2,179,184,0.15) 50%, rgba(0,0,0,0.75) 100%)' }}
             >
                 <div className='flex flex-col items-center gap-4 text-center px-6'>
