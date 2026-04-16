@@ -4,6 +4,8 @@ import { MdOutlineDone } from 'react-icons/md';
 import { Link } from 'react-router-dom';
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Pagination, Scrollbar, A11y, Autoplay } from 'swiper/modules';
+import img2 from '../../../assets/HIS GRACE BEACH AVENUE/img_3.jpg';
+import img3 from '../../../assets/HIS GRACE BEACH HOUSES/img_17.jpg'
 
 interface FeatureData {
     images: string[];
@@ -15,35 +17,35 @@ interface FeatureData {
 const Homepage_WhyChoose = () => {
 
     const featureData: FeatureData = {
-        images: [squareImg, img1],
-        title: "Why Choose His Grace Holiday Home in Delhi",
+        images: [squareImg, img1, img2, img3],
+        title: "Why Choose His Grace Home &  Beach Stays in Udupi",
         description:
-            "Discover unparalleled luxury and comfort at Aerovilla and Palm View by JMD Group, ideal for relaxation, celebrations, or business stays in Delhi.",
+            "Our Property is Located in a Peaceful Area.,  a Village Vibe which is Not Far from Main City which is Known as Temple Town and Malpe Beach & World Famous St.Mary's Island with Basaltic Rock formations & Crystal Clear Waters is Very Near Our Stays.",
         features: [
             {
-                title: "Prime Locations in Delhi",
+                title: "Prime Location in Udupi",
                 description:
-                    "Our properties are strategically located in key areas of Delhi, ensuring easy access to business hubs, tourist attractions, and transport facilities."
+                    "Our properties are strategically located in key areas of Udupi, ensuring easy access to business hubs, tourist attractions, and transport facilities."
             },
             {
-                title: "Comfort & Cleanliness",
+                title: "Comfortable & Hygienic Stay",
                 description:
-                    "We provide well-maintained, spacious, and hygienic accommodations to ensure a relaxing and enjoyable stay."
+                    "Our rooms are thoughtfully designed, well-maintained, and cleaned regularly to ensure a safe, relaxing, and pleasant experience."
             },
             {
-                title: "Affordable Luxury",
+                title: "Peaceful Coastal Ambience",
                 description:
-                    "Experience premium hospitality and modern amenities at competitive prices."
+                    "Enjoy a calm and refreshing environment away from city noise, surrounded by the natural beauty of Udupi’s coastline."
             },
             {
                 title: "Modern Amenities",
                 description:
-                    "Enjoy free WiFi, air-conditioned rooms, in-house dining, room service, and other contemporary facilities."
+                    "Stay connected and comfortable with essential amenities including free WiFi, air-conditioned rooms, and convenient in-room facilities."
             },
             {
-                title: "Warm Hospitality",
+                title: "Warm & Personalized Hospitality",
                 description:
-                    "Our friendly and professional staff is committed to making your stay in Delhi pleasant and memorable."
+                    "We take pride in offering friendly service and personalized care to make your stay truly memorable."
             }
         ]
     };

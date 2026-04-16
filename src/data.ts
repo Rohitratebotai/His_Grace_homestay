@@ -39,19 +39,19 @@ import BeachH16 from './assets/HIS GRACE BEACH HOUSES/img_27.jpg'
 import BeachH17 from './assets/HIS GRACE BEACH HOUSES/img_29.jpg'
 
 // Property  Images  His Grace Beach Mansion
-import BeachM1 from './assets/HIS GRACE BEACH MANSION/img_1.jpg'
-import BeachM2 from './assets/HIS GRACE BEACH MANSION/img_2.jpg'
-import BeachM3 from './assets/HIS GRACE BEACH MANSION/img_3.jpg'
-import BeachM4 from './assets/HIS GRACE BEACH MANSION/img_4.jpg'
-import BeachM5 from './assets/HIS GRACE BEACH MANSION/img_5.jpg'
-import BeachM6 from './assets/HIS GRACE BEACH MANSION/img_7.jpg'
-import BeachM7 from './assets/HIS GRACE BEACH MANSION/img_9.jpg'
-import BeachM8 from './assets/HIS GRACE BEACH MANSION/img_11.jpg'
-import BeachM9 from './assets/HIS GRACE BEACH MANSION/img_13.jpg'
-import BeachM10 from './assets/HIS GRACE BEACH MANSION/img_15.jpg'
-import BeachM11 from './assets/HIS GRACE BEACH MANSION/img_17.jpg'
-import BeachM12 from './assets/HIS GRACE BEACH MANSION/img_19.jpg'
-import BeachM13 from './assets/HIS GRACE BEACH MANSION/img_20.jpg'
+// import BeachM1 from './assets/HIS GRACE BEACH MANSION/img_1.jpg'
+// import BeachM2 from './assets/HIS GRACE BEACH MANSION/img_2.jpg'
+// import BeachM3 from './assets/HIS GRACE BEACH MANSION/img_3.jpg'
+// import BeachM4 from './assets/HIS GRACE BEACH MANSION/img_4.jpg'
+// import BeachM5 from './assets/HIS GRACE BEACH MANSION/img_5.jpg'
+// import BeachM6 from './assets/HIS GRACE BEACH MANSION/img_7.jpg'
+// import BeachM7 from './assets/HIS GRACE BEACH MANSION/img_9.jpg'
+// import BeachM8 from './assets/HIS GRACE BEACH MANSION/img_11.jpg'
+// import BeachM9 from './assets/HIS GRACE BEACH MANSION/img_13.jpg'
+// import BeachM10 from './assets/HIS GRACE BEACH MANSION/img_15.jpg'
+// import BeachM11 from './assets/HIS GRACE BEACH MANSION/img_17.jpg'
+// import BeachM12 from './assets/HIS GRACE BEACH MANSION/img_19.jpg'
+// import BeachM13 from './assets/HIS GRACE BEACH MANSION/img_20.jpg'
 
 // property images his grace holiday home 1
 import hs1img1 from './assets/HIS GRACE HOLIDAY HOME/HOLIDAY HOME - 1/img_1.jpg'
@@ -344,122 +344,6 @@ export const propertyData = [
 
                 mapSrc: [
                     "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3881.667001414443!2d74.69501307455272!3d13.370970205997727!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbcbd799d3acb0f%3A0x49f276e9f15262a1!2sHis%20Grace%20Beach%20Cottages!5e0!3m2!1sen!2sin!4v1773483235613!5m2!1sen!2sin"
-                ]
-            },
-            {
-                id: 3,
-                property_name: "His Grace Beach Mansion",
-                property_description: "Experience a relaxing coastal stay at His Grace Beach Mansion, a spacious villa located near the beautiful Thottam Beach in Malpe, Udupi. This comfortable property offers well-designed bedrooms, clean washrooms, and a cozy living area perfect for families and groups. Surrounded by the natural beauty of the coastline and close to popular attractions in Malpe and Udupi, the villa provides a peaceful environment where guests can unwind and enjoy the sea breeze. With modern amenities, convenient parking, and a homely atmosphere, His Grace Beach Mansion is an ideal destination for a memorable beachside getaway.",
-
-                property_location: "Thottam Beach Road, Malpe, Udupi, Karnataka 576108",
-
-                property_img: [BeachM1, BeachM2, BeachM3, BeachM4, BeachM5, BeachM6, BeachM7, BeachM8, BeachM9, BeachM10, BeachM11, BeachM12, BeachM13],
-
-                property_gmap: "https://www.google.com/maps/search/?api=1&query=Marigudi+Temple+Thottam+Beach+Road+Malpe+Udupi",
-
-                property_amenities: [
-                    {
-                        amenities_type: "Bedrooms",
-                        amenities_count: 3,
-                        amenities_icon: "bed",
-                    },
-                    {
-                        amenities_type: "Washrooms",
-                        amenities_availablity: "available",
-                        amenities_count: 2,
-                        amenities_icon: "shower",
-                    },
-                    {
-                        amenities_type: "Parking",
-                        amenities_availablity: "available",
-                        amenities_icon: "car",
-                    },
-                    {
-                        amenities_type: "Internet",
-                        amenities_availablity: "available",
-                        amenities_icon: "wifi",
-                    },
-                    {
-                        amenities_type: "Air condition",
-                        amenities_availablity: "available",
-                        amenities_icon: "ac",
-                    }
-                ],
-
-                property_services: ["Mineral Water", "Free Parking", "TV", "Hot & Cold Water"],
-
-                status: "Available",
-
-                property_details: [
-                    {
-                        type: "Newspaper",
-                        value: "Un-available"
-                    },
-                    {
-                        type: "Security",
-                        value: "available"
-                    },
-                    {
-                        type: "Sanitizers",
-                        value: "available"
-                    },
-                    {
-                        type: "Ceiling Fan",
-                        value: "available"
-                    }
-                ],
-
-                property_aditional_details: [
-                    {
-                        type: "CCTV",
-                        value: "available"
-                    },
-                    {
-                        type: "Fire Extinguishers",
-                        value: "available"
-                    }
-                ],
-
-                property_address: [
-                    {
-                        type: "Place",
-                        value: "Near D'souza Compound"
-                    },
-                    {
-                        type: "City",
-                        value: "Udupi"
-                    },
-                    {
-                        type: "Area",
-                        value: "Thottam Beach Road, Malpe"
-                    },
-                    {
-                        type: "State",
-                        value: "Karnataka"
-                    },
-                    {
-                        type: "Postal Code",
-                        value: "576108"
-                    },
-                    {
-                        type: "Country",
-                        value: "India"
-                    }
-                ],
-
-                property_contact: [
-                    {
-                        type: "Phone",
-                        value: "+91 8310510761"
-                    },
-                    {
-                        type: "Email",
-                        value: "marvelousmangalore@gmail.com"
-                    }
-                ],
-
-                mapSrc: [
-                    "https://www.google.com/maps?q=Marigudi+Temple+Thottam+Beach+Road+Malpe+Udupi+Karnataka+576108&output=embed"
                 ]
             },
         ]

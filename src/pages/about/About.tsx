@@ -14,14 +14,14 @@ const About = () => {
                 {/* Title */}
                 <div>
                     <span className="text-4xl font-medium">
-                        Welcome to His Grace Holiday Home in Kodavoor
+                        Welcome to His Grace Holiday Home in Udupi
                     </span>
                 </div>
 
                 {/* Description */}
                 <div className="text-base font-thin flex flex-col gap-6 px-4 sm:px-6 md:px-12 lg:px-16 xl:px-20 py-8 max-w-7xl mx-auto">
                     <p className="text-gray-700 text-justify">
-                        Located at D'souza Compound, Garadimajalu Post in the peaceful area of Kodavoor, Karnataka, His Grace Holiday Home offers a comfortable and relaxing stay near the beautiful coastal town of Udupi. Surrounded by greenery and a calm neighborhood, our property provides a perfect escape for travelers seeking peace, comfort, and convenience.
+                        Located at D'souza Compound, Garadimajalu Post in the peaceful area of Udupi, Karnataka, His Grace Holiday Home offers a comfortable and relaxing stay near the beautiful coastal town of Udupi. Surrounded by greenery and a calm neighborhood, our property provides a perfect escape for travelers seeking peace, comfort, and convenience.
                     </p>
 
                     <p className="text-gray-700 text-justify">
@@ -33,7 +33,7 @@ const About = () => {
                     </p>
 
                     <p className="text-gray-700 text-justify">
-                        Experience genuine hospitality at His Grace Holiday Home in Kodavoor — where comfort, peace, and personalized care come together to create a memorable stay for every guest.
+                        Experience genuine hospitality at His Grace Holiday Home in Udupi — where comfort, peace, and personalized care come together to create a memorable stay for every guest.
                     </p>
                 </div>
             </div>
@@ -42,9 +42,9 @@ const About = () => {
             <div>
                 <Parallax
                     image={img1}
-                    title={'His Grace Holiday Home – Your Comfortable Stay in Kodavoor'}
+                    title={'His Grace Holiday Home – Your Comfortable Stay in Malpe, Udupi'}
                     description={
-                        'Kodavoor, located near the beautiful coastal town of Udupi in Karnataka, offers a peaceful and refreshing environment for travelers. His Grace Holiday Home provides a comfortable and relaxing stay surrounded by calm neighborhoods and natural beauty, making it an ideal place for families, pilgrims, and visitors exploring the charm of coastal Karnataka.'
+                        'Malpe Udupi, located near the beautiful coastal town of Udupi in Karnataka, offers a peaceful and refreshing environment for travelers. His Grace Holiday Home provides a comfortable and relaxing stay surrounded by calm neighborhoods and natural beauty, making it an ideal place for families, pilgrims, and visitors exploring the charm of coastal Karnataka.'
                     }
                 />
             </div>

@@ -51,7 +51,7 @@ const CancellationPolicy: React.FC = () => {
                     <li>Guests are required to show a photo identification and credit card upon check-in.</li>
                     <li>Please note that all Special Requests are subject to availability and additional charges may apply.</li>
                     <li>If cancelled before 7 days: 85% refund, Between 7 days-72 hrs: 50% refund, Less than 72hrs, No-Shows or Early Checkout: No refund.</li>
-                    <li>Local citizens of Delhi and Delhi NCR are not eligible for booking rooms.</li>
+                    <li>Local citizens of Udupi and Udupi NCR are not eligible for booking rooms.</li>
                     <li>We reserve the right to cancel or modify reservations where it appears that a customer has engaged in fraudulent or inappropriate activity or under other circumstances where it appears that the reservations contain or resulted from a mistake or error.</li>
                     <li>To make modifications or cancellations please login to "Cancel/Reschedule Booking" section on booking page.</li>
                     <li>Visitor not allowed in guest room.</li>

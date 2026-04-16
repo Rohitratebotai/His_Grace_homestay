@@ -5,7 +5,7 @@ import Homepage_LetUsGuide from "../../components/homepage_components/homepage_l
 import Homepage_Testimonial from "../../components/homepage_components/homepage_testimonial/Homepage_Testimonial"
 import Homepage_WhyChoose from "../../components/homepage_components/homepage_whychoose/Homepage_WhyChoose"
 import Slider from "../../components/homepage_components/slider/Slider"
-import img from '../../assets/NearByplaces/JMD.jpg'
+import img from '../../assets/parallax.jpeg'
 import Homepage_Categories from "../../components/homepage_components/homepage_categories/Homepage_Categories"
 // import bgImg from '../../assets/bg.jpg'
 
@@ -22,9 +22,9 @@ const Home = () => {
             <div>
                 <Parallax
                     image={img}
-                    title={'His Grace Holiday Home – Your Comfortable Stay in Kodavoor'}
+                    title={'His Grace Holiday Home – Your Comfortable Stay in Malpe, Udupi'}
                     description={
-                        'Located in Kodavoor near the beautiful coastal town of Udupi, Karnataka, His Grace Holiday Home offers a peaceful and comfortable retreat for travelers. Surrounded by a calm neighborhood and natural beauty, the property provides a relaxing stay for families, pilgrims, and visitors exploring the charm, temples, and beaches of coastal Karnataka.'
+                        'Located in malpe near the beautiful coastal town of Udupi, Karnataka, His Grace Holiday Home offers a peaceful and comfortable retreat for travelers. Surrounded by a calm neighborhood and natural beauty, the property provides a relaxing stay for families, pilgrims, and visitors exploring the charm, temples, and beaches of coastal Karnataka.'
                     }
                 />
             </div>

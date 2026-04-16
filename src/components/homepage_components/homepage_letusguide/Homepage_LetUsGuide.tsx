@@ -17,7 +17,7 @@ const Homepage_LetUsGuide = () => {
                     {/* right section  */}
                     <div className="flex-1 flex flex-col gap-6 md:gap-14 text-Bg_Primary">
                         <span className="text-base md:text-xl font-light text-center md:text-left">
-                            Delhi, the capital city of India, is a vibrant blend of history and modernity. With its iconic landmarks, bustling markets, and rich cultural heritage, Delhi offers an unforgettable experience for both tourists and residents alike.
+                            Udupi is a destination where spiritual life, coastal landscapes, and culinary heritage exist in perfect harmony. Known across the world for its temple traditions and distinctive vegetarian cuisine, Udupi offers a deeply rooted cultural experience shaped by devotion, discipline, and simplicity.
                         </span>
                         <span className="text-center md:text-left">
                             <Link to={'/contact'} className="px-6 py-3 bg-primary text-lg md:text-xl rounded-2xl inline-block">

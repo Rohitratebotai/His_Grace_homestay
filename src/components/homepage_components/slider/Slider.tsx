@@ -3,12 +3,11 @@ import { Navigation, Pagination, Scrollbar, A11y, Autoplay } from 'swiper/module
 import logo from '../../../assets/white_logo-removebg-preview.png'
 import '../../../App.css';
 // import Homepage_form from '../homepage_form/Homepage_form';
-import imgf1 from '../../../assets/HIS GRACE BEACH AVENUE/img_19.jpg'
-import imgf2 from '../../../assets/HIS GRACE PREMIUM HOMESTAY/img_1.jpg';
-import imgf3 from '../../../assets/HIS GRACE BEACH AVENUE/img_10.jpg';
-import imgf4 from '../../../assets/HIS GRACE BEACH MANSION/img_20.jpg';
-import imgf5 from '../../../assets/HIS GRACE HOLIDAY HOME/HOLIDAY HOME - 1/img_2.jpg';
-import imgf6 from '../../../assets/HIS GRACE HOLIDAY HOME/HOLIDAY HOME - 2/img_4.jpg';
+import imgf1 from '../../../assets/HIS GRACE HOLIDAY HOME/HOLIDAY HOME - 1/img_2.jpg'
+import imgf2 from '../../../assets/HIS GRACE HOLIDAY HOME/HOLIDAY HOME - 2/img_1.jpg';
+import imgf3 from '../../../assets/HIS GRACE PREMIUM HOMESTAY/img_1.jpg';
+import imgf4 from '../../../assets/HIS GRACE BEACH AVENUE/img_19.jpg';
+import imgf5 from '../../../assets/HIS GRACE BEACH HOUSES/img_2.jpg';
 
 import { useEffect, useState } from 'react';
 
@@ -21,7 +20,6 @@ const Slider = () => {
         { id: 3, src: imgf3, alt: 'Featured Image 3' },
         { id: 4, src: imgf4, alt: 'Featured Image 4' },
         { id: 5, src: imgf5, alt: 'Featured Image 5' },
-        { id: 6, src: imgf6, alt: 'Featured Image 6' },
     ];
 
     const MobileImages = [
@@ -29,6 +27,7 @@ const Slider = () => {
         { id: 2, src: imgf2, alt: 'Mobile Image 2' },
         { id: 3, src: imgf3, alt: 'Mobile Image 3' },
         { id: 4, src: imgf4, alt: 'Mobile Image 4' },
+        { id: 5, src: imgf4, alt: 'Mobile Image 5' },
     ];
 
 
