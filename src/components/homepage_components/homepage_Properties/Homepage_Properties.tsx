@@ -225,6 +225,7 @@ const Homepage_Properties = () => {
                     display: inline-block;
                     transition: all 0.22s;
                     white-space: nowrap;
+                    cursor: pointer;
                 }
                 .hp-book-btn:hover {
                     background: #02b3b8;

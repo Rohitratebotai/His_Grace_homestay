@@ -124,6 +124,7 @@ export const propertyData = [
                 property_img: [BeachA1, BeachA2, BeachA3, BeachA4, BeachA5, BeachA6, BeachA7, BeachA8, BeachA9, BeachA10, BeachA11, BeachA12, BeachA13, BeachA14],
 
                 property_gmap: "https://www.google.com/maps/search/?api=1&query=His+Grace+Beach+Avenue+Malpe+Udupi",
+                property_bookNow:"https://booking.hisgraceholidayhomes.com/hotel/hotel-details?hotel_id=221",
 
                 property_amenities: [
                     {
@@ -240,6 +241,8 @@ export const propertyData = [
                 property_img: [BeachH1, BeachH2, BeachH3, BeachH4, BeachH5, BeachH6, BeachH7, BeachH8, BeachH9, BeachH10, BeachH11, BeachH12, BeachH13, BeachH14, BeachH15, BeachH16, BeachH17],
 
                 property_gmap: "https://www.google.com/maps/search/?api=1&query=His+Grace+Beach+Cottages+Malpe+Udupi",
+                
+                property_bookNow:"https://booking.hisgraceholidayhomes.com/hotel/hotel-details?hotel_id=218",
 
                 property_amenities: [
                     {
@@ -363,6 +366,8 @@ export const propertyData = [
                 property_img: [hs1img1, hs1img2, hs1img3, hs1img4, hs1img5, hs1img6, hs1img7, hs1img8, hs1img9, hs1img10, hs1img11, hs1img12, hs1img13, hs1img14, hs1img15, hs1img16, hs1img17, hs1img18],
 
                 property_gmap: "https://www.google.com/maps/search/?api=1&query=Dsouza+Compound+Garadimajalu+Post+Kodavoor+Udupi",
+                
+                property_bookNow:"https://booking.hisgraceholidayhomes.com/hotel/hotel-details?hotel_id=223",
 
                 property_amenities: [
                     {
@@ -479,6 +484,8 @@ export const propertyData = [
                 property_img: [hs2img1, hs2img2, hs2img3, hs2img4, hs2img5, hs2img6, hs2img7, hs2img8, hs2img9, hs2img10, hs2img11, hs2img12, hs2img13, hs2img14, hs2img15, hs2img16, hs2img17],
 
                 property_gmap: "https://www.google.com/maps/search/?api=1&query=Dsouza+Compound+Garadimajalu+Post+Kodavoor+Udupi",
+                
+                property_bookNow:"https://booking.hisgraceholidayhomes.com/hotel/hotel-details?hotel_id=224",
 
                 property_amenities: [
                     {
@@ -595,6 +602,8 @@ export const propertyData = [
                 property_img: [ph1, ph2, ph3, ph4, ph5, ph6, ph7, ph8, ph9, ph10, ph11, ph12, ph13],
 
                 property_gmap: "https://www.google.com/maps/search/?api=1&query=Dsouza+Compound+Garadimajalu+Post+Kodavoor+Udupi",
+                
+                property_bookNow:"https://booking.hisgraceholidayhomes.com/hotel/hotel-details?hotel_id=222",
 
                 property_amenities: [
                     {

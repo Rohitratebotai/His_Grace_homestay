@@ -6,6 +6,8 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Pagination, Scrollbar, A11y, Autoplay } from 'swiper/modules';
 import img2 from '../../../assets/HIS GRACE BEACH AVENUE/img_3.jpg';
 import img3 from '../../../assets/HIS GRACE BEACH HOUSES/img_17.jpg'
+import img4 from '../../../assets/HIS GRACE BEACH HOUSES/img_18.jpg';
+import img5 from '../../../assets/HIS GRACE BEACH HOUSES/img_22.jpg';
 
 interface FeatureData {
     images: string[];
@@ -17,7 +19,7 @@ interface FeatureData {
 const Homepage_WhyChoose = () => {
 
     const featureData: FeatureData = {
-        images: [squareImg, img1, img2, img3],
+        images: [squareImg, img1, img2, img3, img4, img5],
         title: "Why Choose His Grace Home &  Beach Stays in Udupi",
         description:
             "Our Property is Located in a Peaceful Area.,  a Village Vibe which is Not Far from Main City which is Known as Temple Town and Malpe Beach & World Famous St.Mary's Island with Basaltic Rock formations & Crystal Clear Waters is Very Near Our Stays.",

@@ -114,7 +114,7 @@ const Navbar = () => {
                 position: 'fixed', top: 0, left: 0, right: 0,
                 zIndex: 200,
                 transition: 'background 0.4s, box-shadow 0.4s',
-                background: isScrolled ? 'rgba(250,248,244,0.97)' : 'rgba(250,248,244,0.97)',
+                background: isScrolled ? 'rgba(250,248,244,0.97)' : '#080808',
                 boxShadow: isScrolled ? '0 2px 24px rgba(2,100,104,0.08)' : 'none',
                 backdropFilter: isScrolled ? 'blur(14px)' : 'none',
                 WebkitBackdropFilter: isScrolled ? 'blur(14px)' : 'none',
